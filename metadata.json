@@ -1,0 +1,6 @@
+{
+  "name": "MAVI AI",
+  "description": "MAVI AI – Your Personal AI Assistant with real-time streaming Gemini responses, bilingual Hindi and English support, voice input, multimodal attachments, and synced chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

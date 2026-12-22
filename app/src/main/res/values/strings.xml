@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MAVI AI</string>
+    <string name="app_tagline">Your Personal AI Assistant</string>
+    <string name="ceo_name">Gurjar Shiva Mavi</string>
+    <string name="ceo_origin">Augarpur</string>
+    <string name="ceo_attribution">CEO &amp; Founder: Gurjar Shiva Mavi • Augarpur</string>
+    <string name="firebase_preview_notice">Preview Mode: AI responses are locally simulated samples. Enable Firebase in AI Studio to connect live Gemini AI and cloud sync.</string>
+    <string name="google_signin_firebase_notice">Google Sign-In &amp; cloud sync require Firebase setup.</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="terms_title">Terms of Service</string>
+    <string name="privacy_policy_body">MAVI AI stores your account profile, preferences, and chat conversations locally on your device using encrypted password hashing and SQLite storage. No personal data is shared with third-party advertisers. Voice input uses Android system speech services when you tap the microphone, and media attachments use the zero-permission Android Photo Picker or system document picker. You may clear your chat history or delete individual conversations at any time from the sidebar or Account Settings.</string>
+    <string name="terms_body">By using MAVI AI – Your Personal AI Assistant, you agree to use generated content responsibly for education, writing, translation, coding, and productivity. In Preview Mode (without Firebase enabled), responses are locally generated sample previews and should not be relied upon for medical, legal, or financial decisions. You retain ownership of prompts you create and conversations stored on your device.</string>
+</resources>
